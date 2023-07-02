@@ -14,6 +14,17 @@ Cauldron.remove(<minecraft:gunpowder>, false);
 
 // removeAll(boolean stoked)
 Cauldron.removeAll(true);
+
+// tiny 1337 convenience hack
+function replaceCauldron(outputs as IItemStack[], inputs as IIngredient[], stoked as bool) {
+	Cauldron.remove(outputs[0], stoked);
+	if (stoked) {
+		Cauldron.addStoked(outputs, inputs);
+	} else {
+		Cauldron.addUnstoked(outputs, inputs);
+	}
+}
+
 ```
 
 ## Crucible
