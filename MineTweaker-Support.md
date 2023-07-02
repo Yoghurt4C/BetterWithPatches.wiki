@@ -55,9 +55,10 @@ import mods.betterwithmods.HeatRegistry;
 // 8 = stoked fire
 HeatRegistry.addHeatSource(<minecraft:cactus>, 8);
 
-// addHeatSource(IItemStack block, int meta, int heat)
-// workaround for the above method forcing "wildcard" mode for 0 meta
-HeatRegistry.addHeatSource(<minecraft:wool>, 0, 2);
+// pass wildcard meta to register every possible state of one block as a single Heat Source
+HeatRegistry.addHeatSource(<minecraft:wool>.anyDamage(), 1);
+// or
+HeatRegistry.addHeatSource(<minecraft:wool:32767>, 1);
 ```
 
 ## Kiln
@@ -66,6 +67,8 @@ import mods.betterwithmods.Kiln;
 
 // add(IItemStack[] output, IIngredient block)
 Kiln.add([<minecraft:iron_bars> * 2], <ore:oreIron>);
+
+Kiln.add([<minecraft:sand>], <minecraft:stained_glass>.anyDamage());
 
 // remove(IIngredient input)
 Kiln.remove(<minecraft:clay>);
@@ -95,6 +98,8 @@ import mods.betterwithmods.Saw;
 // add(IItemStack[] outputs, IIngredient block);
 Saw.add([<minecraft:dye:4> * 9], <minecraft:lapis_block>);
 
+Saw.add([<minecraft:string> * 4, <minecraft:wool>.anyDamage());
+
 // addEntity(string entityName, boolean choppingBlock, IItemStack[] drops, int dropChance)
 // you can get every entityName in the game through the /summon command
 // if choppingBlock is true, the specified drops *only* drop when a chopping block is under the entity
@@ -111,6 +116,8 @@ import mods.betterwithmods.Turntable;
 
 // add(IItemStack[] output, IIngredient block)
 Turntable.add([<minecraft:skull>, <minecraft:coal:1> * 3], <ore:logWood>);
+
+Turntable.add([<minecraft:hardened_clay>], <minecraft:stained_hardened_clay>.anyDamage());
 
 // remove(IIngredient input)
 Turntable.remove(<minecraft:clay>);
