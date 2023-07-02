@@ -15,7 +15,7 @@ Cauldron.remove(<minecraft:gunpowder>, false);
 // removeAll(boolean stoked)
 Cauldron.removeAll(true);
 
-// tiny 1337 convenience hack
+// tiny 1337 convenience hack, add this directly to your zs script file
 function replaceCauldron(outputs as IItemStack[], inputs as IIngredient[], stoked as bool) {
 	Cauldron.remove(outputs[0], stoked);
 	if (stoked) {
