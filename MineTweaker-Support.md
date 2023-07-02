@@ -98,7 +98,7 @@ import mods.betterwithmods.Saw;
 // add(IItemStack[] outputs, IIngredient block);
 Saw.add([<minecraft:dye:4> * 9], <minecraft:lapis_block>);
 
-Saw.add([<minecraft:string> * 4, <minecraft:wool>.anyDamage());
+Saw.add([<minecraft:string> * 4>], <minecraft:wool>.anyDamage());
 
 // addEntity(string entityName, boolean choppingBlock, IItemStack[] drops, int dropChance)
 // you can get every entityName in the game through the /summon command
