@@ -101,7 +101,7 @@ Saw.add([<minecraft:dye:4> * 9], <minecraft:lapis_block>);
 Saw.add([<minecraft:string> * 4>], <minecraft:wool>.anyDamage());
 
 // addEntity(string entityName, boolean choppingBlock, IItemStack[] drops, int dropChance)
-// you can get every entityName in the game through the /summon command
+// you can get every vanilla entityName in the game through the /summon command, modded entities are seemingly only partially printed with /mt entities
 // if choppingBlock is true, the specified drops *only* drop when a chopping block is under the entity
 Saw.addEntity("Sheep", true, [<minecraft:gold_ingot>], 100);
 
