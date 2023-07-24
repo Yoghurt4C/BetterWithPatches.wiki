@@ -125,3 +125,15 @@ Turntable.remove(<minecraft:clay>);
 // removeAll()
 Turntable.removeAll();
 ```
+
+
+## HCFurnace
+```zenscript
+import mods.betterwithmods.HCFurnace;
+
+// add(IIngredient input, int ticks)
+HCFurnace.add(<minecraft:clay>, 1600);
+
+// remove(IIngredient input)
+HCFurnace.remove(<ore:oreIron>);
+```
