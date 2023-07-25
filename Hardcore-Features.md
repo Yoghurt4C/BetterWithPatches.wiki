@@ -1,6 +1,6 @@
 | Feature        | Status | Notes                                       |
 |:--------------:|:------:|:-------------------------------------------:|
-| HCArmor        | ❌      |                                             |
+| HCArmor        | ✅      |                                             |
 | HCBabyZombies  | ❌      |                                             |
 | HCBeacons      | ❌      |                                             |
 | HCBeds         | ❌      |                                             |
@@ -30,7 +30,7 @@
 | HCLumber       | ✅      | HCWood in 1.7 BWM (Patched by BWP)          |
 | HCMelon        | ❌      |                                             |
 | HCMobEquipment | ❌      |                                             |
-| HCMovement     | ❌      |                                             |
+| HCMovement     | ✅      |                                             |
 | HCNames        | ❌      |                                             |
 | HCNetherBrick  | ❌      |                                             |
 | HCOres         | ❌      |                                             |
