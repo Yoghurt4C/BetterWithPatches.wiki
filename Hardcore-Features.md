@@ -1,3 +1,8 @@
+### Legend
+* ❌ = Not Implemented
+* ✅ = Implemented (Either fully or partially, may vary due to differences in Minecraft versions)
+* 🆕 = Custom Implementation
+
 | Feature        | Status | Notes                                       |
 |:--------------:|:------:|:-------------------------------------------:|
 | HCArmor        | ✅      |                                             |
@@ -43,7 +48,7 @@
 | HCSpawn        | ❌      |                                             |
 | HCStrata       | ❌      |                                             |
 | HCStructures   | ❌      |                                             |
-| HCStumping     | 🆕     | HCTreestumps in BWP (Custom implementation) |
+| HCStumping     | 🆕      | HCTreestumps in BWP                         |
 | HCTools        | ❌      |                                             |
 | HCTorches      | ❌      |                                             |
 | HCVillages     | ❌      |                                             |
