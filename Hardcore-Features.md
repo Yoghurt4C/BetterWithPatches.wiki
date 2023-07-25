@@ -3,6 +3,7 @@
 * ✅ = Implemented (Either fully or partially, may vary due to differences in Minecraft versions)
 * 🆕 = Custom Implementation
 
+### Table of Features
 | Feature        | Status | Notes                                       |
 |:--------------:|:------:|:-------------------------------------------:|
 | HCArmor        | ✅      |                                             |
