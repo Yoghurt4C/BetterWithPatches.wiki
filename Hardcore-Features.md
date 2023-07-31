@@ -39,7 +39,7 @@
 | HCMovement     | ✅      |                                             |
 | HCNames        | ❌      |                                             |
 | HCNetherBrick  | ❌      |                                             |
-| HCOres         | ❌      |                                             |
+| HCOres         | ✅      |                                             |
 | HCPiles        | ❌      |                                             |
 | HCRedstone     | ❌      |                                             |
 | HCSapling      | ❌      |                                             |
